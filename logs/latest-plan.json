@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-11-29T01:07:53+00:00",
- "run_id": "20261129T010753Z",
+ "generated_at": "2026-11-30T09:40:20+00:00",
+ "run_id": "20261130T094020Z",
  "mode": "apply",
  "what_if": false,
  "inbox_kind": "fresh_inbox",
@@ -350,19 +350,19 @@
  ],
  "songs": [
   {
-   "title": "Somewhere I Belong (Cinematic Version)",
+   "title": "Nighttext",
    "artists": [
-    "Miren Mey"
+    "Ozycion"
    ],
-   "uri": "spotify:track:7raRWDdFzwimj5KDCozBgG",
-   "added_at": "2026-11-28T06:35:35+00:00",
-   "age_days": 0.8,
+   "uri": "spotify:track:7zuRqY8Jqrpehk3sDllcRo",
+   "added_at": "2026-11-29T09:45:05+00:00",
+   "age_days": 1.0,
    "decision": "will_move",
    "reason": "rule 'Catch-all -> The Simulation Archives' matched and the song is old enough",
    "rule": "Catch-all -> The Simulation Archives",
    "target_playlist": "The Simulation Archives",
    "target_status": "resolved",
-   "eligible_on": "2026-11-28T06:35:35+00:00",
+   "eligible_on": "2026-11-29T09:45:05+00:00",
    "target_position": "top",
    "language": {
     "value": null,
@@ -422,7 +422,7 @@
          "Anavae"
         ],
         "actual": [
-         "Miren Mey"
+         "Ozycion"
         ],
         "passed": false
        }
@@ -440,7 +440,7 @@
          "Linkin Park"
         ],
         "actual": [
-         "Miren Mey"
+         "Ozycion"
         ],
         "passed": false
        }
@@ -458,7 +458,7 @@
          "Queen"
         ],
         "actual": [
-         "Miren Mey"
+         "Ozycion"
         ],
         "passed": false
        }
@@ -476,7 +476,7 @@
          "Twenty One Pilots"
         ],
         "actual": [
-         "Miren Mey"
+         "Ozycion"
         ],
         "passed": false
        }
@@ -494,7 +494,7 @@
          "Klasey Jones"
         ],
         "actual": [
-         "Miren Mey"
+         "Ozycion"
         ],
         "passed": false
        }
@@ -512,7 +512,7 @@
          "The Midnight"
         ],
         "actual": [
-         "Miren Mey"
+         "Ozycion"
         ],
         "passed": false
        }
@@ -574,7 +574,7 @@
      }
     ],
     "decided_by": "Catch-all -> The Simulation Archives",
-    "age_days": 0.7724328091319445
+    "age_days": 0.9967083850694445
    }
   }
  ]
