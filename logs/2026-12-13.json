@@ -1,0 +1,192 @@
+{
+ "date": "2026-12-13",
+ "dry_run": false,
+ "evaluated": 4,
+ "moved": [
+  {
+   "track": "secrets (turn to gold)",
+   "artist": "Dominic Donner",
+   "uri": "spotify:track:3mhUgQYXgFI7tAqOiaSjJW",
+   "playlist": "The Simulation Archives",
+   "playlist_id": "79yR6353WPZ4marOYReGJ2",
+   "rule": "Catch-all -> The Simulation Archives",
+   "matched": {
+    "any": true
+   },
+   "age_days": 0.6,
+   "threshold_days": 0,
+   "already_in_target": false,
+   "original_added_at": "2026-12-12T15:47:09+00:00",
+   "target_position": "top"
+  },
+  {
+   "track": "One More Light (Instrumental)",
+   "artist": "Linkin Park",
+   "uri": "spotify:track:0yL46UtgzVtn7npJVQBzSe",
+   "playlist": "Dead Dreams' Disco",
+   "playlist_id": "15mxJkqdSBTinxRNvftYOq",
+   "rule": "Linkin Park -> Dead Dreams' Disco",
+   "matched": {
+    "artist_in": "Linkin Park"
+   },
+   "age_days": 0.7,
+   "threshold_days": 0,
+   "already_in_target": false,
+   "original_added_at": "2026-12-12T14:24:05+00:00",
+   "target_position": "bottom"
+  },
+  {
+   "track": "Heavenbound",
+   "artist": "Mt. Wolf",
+   "uri": "spotify:track:482OSODPNgnvIPRyByk0sm",
+   "playlist": "The Simulation Archives",
+   "playlist_id": "79yR6353WPZ4marOYReGJ2",
+   "rule": "Catch-all -> The Simulation Archives",
+   "matched": {
+    "any": true
+   },
+   "age_days": 0.8,
+   "threshold_days": 0,
+   "already_in_target": false,
+   "original_added_at": "2026-12-12T12:23:16+00:00",
+   "target_position": "top"
+  },
+  {
+   "track": "Tender War",
+   "artist": "Mathias Bellot",
+   "uri": "spotify:track:0ClHgdRXCHGnMYcqMMPgDt",
+   "playlist": "The Simulation Archives",
+   "playlist_id": "79yR6353WPZ4marOYReGJ2",
+   "rule": "Catch-all -> The Simulation Archives",
+   "matched": {
+    "any": true
+   },
+   "age_days": 0.8,
+   "threshold_days": 0,
+   "already_in_target": false,
+   "original_added_at": "2026-12-12T11:34:53+00:00",
+   "target_position": "top"
+  }
+ ],
+ "skipped_no_match": 0,
+ "skipped_too_young": [],
+ "skipped_playlist_missing": [],
+ "errors": [],
+ "warnings": [],
+ "journal": [
+  {
+   "uri": "spotify:track:0ClHgdRXCHGnMYcqMMPgDt",
+   "name": "Tender War",
+   "artists": "Mathias Bellot",
+   "original_added_at": "2026-12-12T11:34:53+00:00",
+   "target_playlist_id": "79yR6353WPZ4marOYReGJ2",
+   "already_in_target": false
+  },
+  {
+   "uri": "spotify:track:0yL46UtgzVtn7npJVQBzSe",
+   "name": "One More Light (Instrumental)",
+   "artists": "Linkin Park",
+   "original_added_at": "2026-12-12T14:24:05+00:00",
+   "target_playlist_id": "15mxJkqdSBTinxRNvftYOq",
+   "already_in_target": false
+  },
+  {
+   "uri": "spotify:track:3mhUgQYXgFI7tAqOiaSjJW",
+   "name": "secrets (turn to gold)",
+   "artists": "Dominic Donner",
+   "original_added_at": "2026-12-12T15:47:09+00:00",
+   "target_playlist_id": "79yR6353WPZ4marOYReGJ2",
+   "already_in_target": false
+  },
+  {
+   "uri": "spotify:track:482OSODPNgnvIPRyByk0sm",
+   "name": "Heavenbound",
+   "artists": "Mt. Wolf",
+   "original_added_at": "2026-12-12T12:23:16+00:00",
+   "target_playlist_id": "79yR6353WPZ4marOYReGJ2",
+   "already_in_target": false
+  }
+ ],
+ "http_audit": {
+  "POST accounts.spotify.com": 1,
+  "GET api.spotify.com": 23,
+  "POST api.spotify.com": 2,
+  "DELETE api.spotify.com": 1
+ },
+ "runtime_seconds": 27.1,
+ "run_id": "20261213T071513Z",
+ "mode": "apply",
+ "what_if": false,
+ "liked_before": 4,
+ "liked_after": 0,
+ "verdict": "ok",
+ "rule_counts": {
+  "Hindi -> Dil": 0,
+  "Malayalam -> NewAgeMadrasMail": 0,
+  "Anavae -> Anavae binge list": 0,
+  "Linkin Park -> Dead Dreams' Disco": 1,
+  "Queen -> Her Highness": 0,
+  "Twenty One Pilots -> Riffs in the air": 0,
+  "Klasey Jones -> The Klasey Universe": 0,
+  "The Midnight -> Midnight Mixer": 0,
+  "Route to artist's home playlist (draft)": 0,
+  "Japanese -> nani mo wakaranai": 0,
+  "English -> The Simulation Archives": 0,
+  "Catch-all -> The Simulation Archives": 3
+ },
+ "config_hash": "8387563aecd6",
+ "plan_counts": {
+  "will_move": 4,
+  "too_young": 0,
+  "no_match": 0,
+  "target_problem": 0,
+  "blocked": 0
+ },
+ "started_at": "2026-12-13T07:15:13+00:00",
+ "finished_at": "2026-12-13T07:15:40+00:00",
+ "scheduled_for": "2026-12-12T22:30:00+00:00",
+ "workflow_started_at": null,
+ "trigger": "schedule",
+ "batches": [
+  {
+   "kind": "add_to_playlist",
+   "target": "79yR6353WPZ4marOYReGJ2",
+   "size": 3,
+   "committed": true,
+   "error": null
+  },
+  {
+   "kind": "add_to_playlist",
+   "target": "15mxJkqdSBTinxRNvftYOq",
+   "size": 1,
+   "committed": true,
+   "error": null
+  },
+  {
+   "kind": "remove_from_liked",
+   "target": "liked",
+   "size": 4,
+   "committed": true,
+   "error": null
+  }
+ ],
+ "reconcile": {
+  "liked_before": 4,
+  "removed": 4,
+  "expected_after": 0,
+  "actual_after": 0,
+  "new_likes_during_run": 0,
+  "lost": 0,
+  "resurrected": 0,
+  "gone_from_target": 0,
+  "ok": true
+ },
+ "moved_uris": [
+  "spotify:track:0ClHgdRXCHGnMYcqMMPgDt",
+  "spotify:track:0yL46UtgzVtn7npJVQBzSe",
+  "spotify:track:3mhUgQYXgFI7tAqOiaSjJW",
+  "spotify:track:482OSODPNgnvIPRyByk0sm"
+ ],
+ "still_liked": [],
+ "restore_command": "python -m src.sync --restore logs/2026-12-13.json --apply"
+}
