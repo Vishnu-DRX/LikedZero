@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-13T22:59:16+00:00",
- "run_id": "20261213T225916Z",
+ "generated_at": "2026-12-15T08:10:50+00:00",
+ "run_id": "20261215T081050Z",
  "mode": "apply",
  "what_if": false,
  "inbox_kind": "fresh_inbox",
@@ -340,7 +340,7 @@
   {
    "name": "The Simulation Archives",
    "status": "resolved",
-   "size": 177,
+   "size": 178,
    "planned_in": 1,
    "rules": [
     "English -> The Simulation Archives",
@@ -350,31 +350,44 @@
  ],
  "songs": [
   {
-   "title": "I&I",
+   "title": "Colors Collide",
    "artists": [
-    "Lost Under Heaven"
+    "French 79",
+    "New Constellations"
    ],
-   "uri": "spotify:track:0fykKqkBxMguTUwcpxDdRv",
-   "added_at": "2026-12-13T19:28:52+00:00",
-   "age_days": 0.1,
+   "uri": "spotify:track:2dF72CQXUiqwfAcL05FnMy",
+   "added_at": "2026-12-14T05:23:44+00:00",
+   "age_days": 1.1,
    "decision": "will_move",
    "reason": "rule 'Catch-all -> The Simulation Archives' matched and the song is old enough",
    "rule": "Catch-all -> The Simulation Archives",
    "target_playlist": "The Simulation Archives",
    "target_status": "resolved",
-   "eligible_on": "2026-12-13T19:28:52+00:00",
+   "eligible_on": "2026-12-14T05:23:44+00:00",
    "target_position": "top",
    "language": {
-    "value": null,
-    "source": null,
-    "confidence": null,
+    "value": "french",
+    "source": "hint",
+    "confidence": 0.6,
     "used_for_rules": false,
-    "withheld": null
+    "withheld": {
+     "language": "french",
+     "source": "hint",
+     "precision": 0.0,
+     "samples": 4,
+     "reason": "below_90_percent"
+    }
    },
    "genres": {
-    "values": [],
-    "source": null,
-    "confidence": null
+    "values": [
+     "electronic",
+     "pop",
+     "deep house",
+     "electronic music",
+     "electropop"
+    ],
+    "source": "musicbrainz",
+    "confidence": 0.6
    },
    "artist_routing": null,
    "explain": {
@@ -422,7 +435,8 @@
          "Anavae"
         ],
         "actual": [
-         "Lost Under Heaven"
+         "French 79",
+         "New Constellations"
         ],
         "passed": false
        }
@@ -440,7 +454,8 @@
          "Linkin Park"
         ],
         "actual": [
-         "Lost Under Heaven"
+         "French 79",
+         "New Constellations"
         ],
         "passed": false
        }
@@ -458,7 +473,8 @@
          "Queen"
         ],
         "actual": [
-         "Lost Under Heaven"
+         "French 79",
+         "New Constellations"
         ],
         "passed": false
        }
@@ -476,7 +492,8 @@
          "Twenty One Pilots"
         ],
         "actual": [
-         "Lost Under Heaven"
+         "French 79",
+         "New Constellations"
         ],
         "passed": false
        }
@@ -494,7 +511,8 @@
          "Klasey Jones"
         ],
         "actual": [
-         "Lost Under Heaven"
+         "French 79",
+         "New Constellations"
         ],
         "passed": false
        }
@@ -512,7 +530,8 @@
          "The Midnight"
         ],
         "actual": [
-         "Lost Under Heaven"
+         "French 79",
+         "New Constellations"
         ],
         "passed": false
        }
@@ -574,7 +593,7 @@
      }
     ],
     "decided_by": "Catch-all -> The Simulation Archives",
-    "age_days": 0.14611184930555557
+    "age_days": 1.1160503898842593
    }
   }
  ]
