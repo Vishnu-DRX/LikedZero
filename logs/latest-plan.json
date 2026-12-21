@@ -1,17 +1,17 @@
 {
  "version": 1,
- "generated_at": "2026-12-21T00:35:50+00:00",
- "run_id": "20261221T003550Z",
+ "generated_at": "2026-12-21T23:27:21+00:00",
+ "run_id": "20261221T232721Z",
  "mode": "apply",
  "what_if": false,
  "inbox_kind": "fresh_inbox",
  "config_hash": "8387563aecd6",
- "liked_total": 1,
+ "liked_total": 2,
  "default_days_threshold": 0,
  "english_default": false,
  "inbox_since": "2026-10-10",
  "counts": {
-  "will_move": 1,
+  "will_move": 2,
   "too_young": 0,
   "no_match": 0,
   "target_problem": 0,
@@ -249,8 +249,8 @@
    "unless": {},
    "uses_language": false,
    "weak_signals_possible": [],
-   "would_match": 1,
-   "wins": 1,
+   "would_match": 2,
+   "wins": 2,
    "target_status": "resolved",
    "status": "ok"
   }
@@ -340,8 +340,8 @@
   {
    "name": "The Simulation Archives",
    "status": "resolved",
-   "size": 180,
-   "planned_in": 1,
+   "size": 181,
+   "planned_in": 2,
    "rules": [
     "English -> The Simulation Archives",
     "Catch-all -> The Simulation Archives"
@@ -350,19 +350,20 @@
  ],
  "songs": [
   {
-   "title": "XXI",
+   "title": "Follow You Into The Dark",
    "artists": [
-    "Avoure"
+    "Alan Wake",
+    "RAKEL"
    ],
-   "uri": "spotify:track:1DJ2dQRsuZDkP9qnETlYqr",
-   "added_at": "2026-12-20T17:45:05+00:00",
-   "age_days": 0.3,
+   "uri": "spotify:track:07gojyqv8r2yHWaSvuaO0J",
+   "added_at": "2026-12-21T12:12:49+00:00",
+   "age_days": 0.5,
    "decision": "will_move",
    "reason": "rule 'Catch-all -> The Simulation Archives' matched and the song is old enough",
    "rule": "Catch-all -> The Simulation Archives",
    "target_playlist": "The Simulation Archives",
    "target_status": "resolved",
-   "eligible_on": "2026-12-20T17:45:05+00:00",
+   "eligible_on": "2026-12-21T12:12:49+00:00",
    "target_position": "top",
    "language": {
     "value": null,
@@ -373,11 +374,8 @@
    },
    "genres": {
     "values": [
-     "melodic techno",
-     "house",
-     "electronica",
-     "breakbeat",
-     "melodic house"
+     "ficticious artist",
+     "fictional"
     ],
     "source": "musicbrainz",
     "confidence": 0.6
@@ -428,7 +426,8 @@
          "Anavae"
         ],
         "actual": [
-         "Avoure"
+         "Alan Wake",
+         "RAKEL"
         ],
         "passed": false
        }
@@ -446,7 +445,8 @@
          "Linkin Park"
         ],
         "actual": [
-         "Avoure"
+         "Alan Wake",
+         "RAKEL"
         ],
         "passed": false
        }
@@ -464,7 +464,8 @@
          "Queen"
         ],
         "actual": [
-         "Avoure"
+         "Alan Wake",
+         "RAKEL"
         ],
         "passed": false
        }
@@ -482,7 +483,8 @@
          "Twenty One Pilots"
         ],
         "actual": [
-         "Avoure"
+         "Alan Wake",
+         "RAKEL"
         ],
         "passed": false
        }
@@ -500,7 +502,8 @@
          "Klasey Jones"
         ],
         "actual": [
-         "Avoure"
+         "Alan Wake",
+         "RAKEL"
         ],
         "passed": false
        }
@@ -518,7 +521,8 @@
          "The Midnight"
         ],
         "actual": [
-         "Avoure"
+         "Alan Wake",
+         "RAKEL"
         ],
         "passed": false
        }
@@ -580,7 +584,235 @@
      }
     ],
     "decided_by": "Catch-all -> The Simulation Archives",
-    "age_days": 0.28525284806712964
+    "age_days": 0.46843579878472225
+   }
+  },
+  {
+   "title": "Blank Shore",
+   "artists": [
+    "Kawari"
+   ],
+   "uri": "spotify:track:37FhflHbo6RelqJsfiGvK6",
+   "added_at": "2026-12-21T14:16:39+00:00",
+   "age_days": 0.4,
+   "decision": "will_move",
+   "reason": "rule 'Catch-all -> The Simulation Archives' matched and the song is old enough",
+   "rule": "Catch-all -> The Simulation Archives",
+   "target_playlist": "The Simulation Archives",
+   "target_status": "resolved",
+   "eligible_on": "2026-12-21T14:16:39+00:00",
+   "target_position": "top",
+   "language": {
+    "value": null,
+    "source": null,
+    "confidence": null,
+    "used_for_rules": false,
+    "withheld": null
+   },
+   "genres": {
+    "values": [],
+    "source": null,
+    "confidence": null
+   },
+   "artist_routing": null,
+   "explain": {
+    "trace": [
+     {
+      "rule": "Hindi -> Dil",
+      "enabled": true,
+      "threshold_days": 0,
+      "conditions": [
+       {
+        "key": "language_in",
+        "wanted": [
+         "hindi"
+        ],
+        "actual": null,
+        "passed": false
+       }
+      ],
+      "result": "failed"
+     },
+     {
+      "rule": "Malayalam -> NewAgeMadrasMail",
+      "enabled": true,
+      "threshold_days": 0,
+      "conditions": [
+       {
+        "key": "language_in",
+        "wanted": [
+         "malayalam"
+        ],
+        "actual": null,
+        "passed": false
+       }
+      ],
+      "result": "failed"
+     },
+     {
+      "rule": "Anavae -> Anavae binge list",
+      "enabled": true,
+      "threshold_days": 0,
+      "conditions": [
+       {
+        "key": "artist_in",
+        "wanted": [
+         "Anavae"
+        ],
+        "actual": [
+         "Kawari"
+        ],
+        "passed": false
+       }
+      ],
+      "result": "failed"
+     },
+     {
+      "rule": "Linkin Park -> Dead Dreams' Disco",
+      "enabled": true,
+      "threshold_days": 0,
+      "conditions": [
+       {
+        "key": "artist_in",
+        "wanted": [
+         "Linkin Park"
+        ],
+        "actual": [
+         "Kawari"
+        ],
+        "passed": false
+       }
+      ],
+      "result": "failed"
+     },
+     {
+      "rule": "Queen -> Her Highness",
+      "enabled": true,
+      "threshold_days": 0,
+      "conditions": [
+       {
+        "key": "artist_in",
+        "wanted": [
+         "Queen"
+        ],
+        "actual": [
+         "Kawari"
+        ],
+        "passed": false
+       }
+      ],
+      "result": "failed"
+     },
+     {
+      "rule": "Twenty One Pilots -> Riffs in the air",
+      "enabled": true,
+      "threshold_days": 0,
+      "conditions": [
+       {
+        "key": "artist_in",
+        "wanted": [
+         "Twenty One Pilots"
+        ],
+        "actual": [
+         "Kawari"
+        ],
+        "passed": false
+       }
+      ],
+      "result": "failed"
+     },
+     {
+      "rule": "Klasey Jones -> The Klasey Universe",
+      "enabled": true,
+      "threshold_days": 0,
+      "conditions": [
+       {
+        "key": "artist_in",
+        "wanted": [
+         "Klasey Jones"
+        ],
+        "actual": [
+         "Kawari"
+        ],
+        "passed": false
+       }
+      ],
+      "result": "failed"
+     },
+     {
+      "rule": "The Midnight -> Midnight Mixer",
+      "enabled": true,
+      "threshold_days": 0,
+      "conditions": [
+       {
+        "key": "artist_in",
+        "wanted": [
+         "The Midnight"
+        ],
+        "actual": [
+         "Kawari"
+        ],
+        "passed": false
+       }
+      ],
+      "result": "failed"
+     },
+     {
+      "rule": "Route to artist's home playlist (draft)",
+      "enabled": false,
+      "threshold_days": 0,
+      "conditions": [],
+      "result": "skipped_disabled"
+     },
+     {
+      "rule": "Japanese -> nani mo wakaranai",
+      "enabled": true,
+      "threshold_days": 0,
+      "conditions": [
+       {
+        "key": "language_in",
+        "wanted": [
+         "japanese"
+        ],
+        "actual": null,
+        "passed": false
+       }
+      ],
+      "result": "failed"
+     },
+     {
+      "rule": "English -> The Simulation Archives",
+      "enabled": true,
+      "threshold_days": 0,
+      "conditions": [
+       {
+        "key": "language_in",
+        "wanted": [
+         "english"
+        ],
+        "actual": null,
+        "passed": false
+       }
+      ],
+      "result": "failed"
+     },
+     {
+      "rule": "Catch-all -> The Simulation Archives",
+      "enabled": true,
+      "threshold_days": 0,
+      "conditions": [
+       {
+        "key": "any",
+        "wanted": true,
+        "actual": true,
+        "passed": true
+       }
+      ],
+      "result": "matched"
+     }
+    ],
+    "decided_by": "Catch-all -> The Simulation Archives",
+    "age_days": 0.3824404284143519
    }
   }
  ]
