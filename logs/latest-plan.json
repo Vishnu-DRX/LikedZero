@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2027-01-01T01:12:44+00:00",
- "run_id": "20270101T011244Z",
+ "generated_at": "2027-01-01T22:50:46+00:00",
+ "run_id": "20270101T225046Z",
  "mode": "apply",
  "what_if": false,
  "inbox_kind": "fresh_inbox",
@@ -340,7 +340,7 @@
   {
    "name": "The Simulation Archives",
    "status": "resolved",
-   "size": 186,
+   "size": 185,
    "planned_in": 0,
    "rules": [
     "English -> The Simulation Archives",
